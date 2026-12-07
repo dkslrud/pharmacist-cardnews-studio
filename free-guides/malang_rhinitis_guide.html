@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1075px;font-family:'Pretendard',sans-serif;background:#f4f6f8;color:#2b2f36;letter-spacing:-0.3px;word-break:keep-all}
+.hero{background:linear-gradient(135deg,#0f6b6b 0%,#1f8f86 55%,#3bb3a0 100%);color:#fff;padding:70px 70px 64px;border-radius:0 0 44px 44px;position:relative;overflow:hidden}
+.hero .chip{display:inline-block;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.45);padding:10px 22px;border-radius:30px;font-size:22px;font-weight:600}
+.hero h1{margin-top:34px;font-size:54px;line-height:1.28;font-weight:800}
+.hero h1 .y{color:#ffe27a}
+.hero p{margin-top:24px;font-size:24px;opacity:.92;line-height:1.55}
+.hero .by{margin-top:18px;font-size:21px;font-weight:700;color:#ffe27a}
+.dot{position:absolute;border-radius:50%;border:3px solid rgba(255,255,255,.35)}
+.wrap{padding:44px 56px 20px}
+.box{background:#fff;border-radius:26px;padding:38px 42px;box-shadow:0 4px 18px rgba(20,40,60,.06);margin-bottom:30px}
+.box h2{font-size:30px;font-weight:800;margin-bottom:14px}
+.box h2 em{font-style:normal;color:#1f8f86}
+.lead{font-size:21px;line-height:1.7;color:#4a505a}
+.lead b{color:#1b1f25}
+.trio{display:flex;gap:14px;margin-top:22px}
+.trio div{flex:1;background:#eef7f5;border-radius:16px;padding:20px 20px;font-size:18px;line-height:1.55;color:#3d4450}
+.trio div b{display:block;color:#0f6b6b;font-size:20px;margin-bottom:6px}
+.card{background:#fff;border-radius:26px;padding:40px 42px 36px 42px;margin-bottom:28px;box-shadow:0 4px 18px rgba(20,40,60,.06);border-left:12px solid var(--c);display:flex;gap:28px}
+.num{flex:none;width:62px;height:62px;border-radius:50%;background:var(--c);color:#fff;font-size:30px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.card h3{font-size:32px;font-weight:800;line-height:1.3}
+.card h3 small{font-size:20px;font-weight:700;color:var(--c);margin-left:10px}
+.card .t{margin-top:14px;font-size:21px;line-height:1.7;color:#4a505a}
+.card .t b{color:#1b1f25}
+.pills{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.pills span{border:1.5px solid #d6dbe2;border-radius:24px;padding:7px 18px;font-size:18px;font-weight:600;color:#3d4450}
+.ev{margin-top:20px;background:#f5f7fa;border-radius:16px;padding:20px 24px;font-size:18px;line-height:1.65;color:#555c66}
+.ev b.k{color:#e0703a}
+sup{font-size:13px;color:#8a919c}
+.tip{background:#fff7e8;border:2px solid #ffd79a;border-radius:24px;padding:32px 38px;margin-bottom:30px;font-size:21px;line-height:1.7;color:#4a505a}
+.tip .h{font-size:26px;font-weight:800;color:#c4620f;margin-bottom:10px}
+.tip b{color:#c4620f}
+.check{background:#eef7f5;border-radius:26px;padding:36px 42px;margin-bottom:30px}
+.check h2{font-size:30px;font-weight:800;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 30px}
+.grid div{font-size:20px;display:flex;gap:12px;align-items:flex-start;line-height:1.45;color:#3d4450}
+.grid i{flex:none;width:24px;height:24px;border:2px solid #6c8a87;border-radius:5px;margin-top:2px;background:#fff}
+.ref{padding:6px 6px 0}
+.ref h4{font-size:20px;font-weight:800;margin-bottom:10px}
+.ref p{font-size:15px;line-height:1.55;color:#6a717c}
+.foot{margin-top:28px;border-top:1px solid #dfe3e8;padding:26px 6px 46px;display:flex;justify-content:space-between;gap:30px}
+.foot .d{font-size:15.5px;line-height:1.6;color:#7a818c;flex:1}
+.foot .s{text-align:right;white-space:nowrap}
+.foot .s b{display:block;font-size:24px;font-weight:800;color:#2b2f36}
+.foot .s span{font-size:15px;color:#7a818c}
+</style></head><body>
+<div class="hero">
+  <div class="dot" style="width:120px;height:120px;right:70px;top:50px"></div>
+  <div class="dot" style="width:46px;height:46px;right:210px;top:150px"></div>
+  <div class="dot" style="width:200px;height:200px;right:-50px;bottom:-60px;border-color:rgba(255,255,255,.2)"></div>
+  <div class="chip">🤧 약사 아빠가 알려주는 비염 아이 영양 가이드</div>
+  <h1>의학박사·약학박사 아빠약사는<br>비염 아이에게 뭐 챙길까?<br><span class="y">5가지</span></h1>
+  <p>영상에서 못다 한 이야기, 성분별로 왜 챙기는지와<br>고를 때 무엇을 봐야 하는지 정리했어요.</p>
+  <div class="by">글 · 의학박사 남박사 × 약학박사 박병태</div>
+</div>
+<div class="wrap">
+  <div class="box">
+    <h2>먼저, <em>영양제보다 기본</em>이 먼저예요</h2>
+    <p class="lead">비염은 코 점막이 먼지·꽃가루·찬 공기에 예민하게 반응하는 상태예요. 영양제는 <b>식단과 생활 관리를 보완하는 역할</b>이고, 치료를 대신하지 않아요.</p>
+    <div class="trio">
+      <div><b>코 세척</b>생리식염수로 코 안을 씻어 자극 물질을 줄여요</div>
+      <div><b>환경 관리</b>실내 습도 40~60%, 침구 먼지·진드기 관리</div>
+      <div><b>진료 먼저</b>증상이 오래가거나 잠을 못 자면 소아청소년과·이비인후과로</div>
+    </div>
+  </div>
+
+  <div class="card" style="--c:#2f9e6e"><div class="num">1</div><div>
+    <h3>유산균<small>장 건강·면역 균형</small></h3>
+    <p class="t">장에는 우리 몸 면역세포가 많이 모여 있어서, 장내 환경과 알레르기 반응의 관계를 살핀 연구가 많아요. 다만 효과는 '유산균'이라는 이름이 아니라 <b>균주마다 달라요.</b> 균주명이 표시된 제품인지 먼저 보세요.</p>
+    <div class="pills"><span>균주명 표시 확인</span><span>보장 균수</span><span>아이가 먹기 쉬운 제형</span></div>
+    <div class="ev">📖 <b class="k">연구 근거</b> 알레르기 비염 무작위 연구 23편(1,919명)을 묶은 메타분석에서 유산균을 먹은 그룹은 비염 관련 삶의 질 점수가 좋아졌어요. 다만 전체 증상 점수 차이는 뚜렷하지 않았고, 연구마다 균주·용량이 달라 근거는 아직 제한적이에요.<sup>[1]</sup></div>
+  </div></div>
+
+  <div class="card" style="--c:#e8a317"><div class="num">2</div><div>
+    <h3>비타민D<small>겨울·실내 생활이 많은 아이</small></h3>
+    <p class="t">비타민D는 햇볕을 받아 피부에서 만들어지는데, 우리나라 사람은 비타민D가 낮은 편이에요. 특히 <b>해가 짧은 겨울, 실내 생활이 많은 아이</b>는 부족해지기 쉬워요. 비타민D가 함께 들어간 오메가3 제품을 고르는 것도 방법이에요.</p>
+    <div class="pills"><span>1일 함량(IU·μg) 확인</span><span>다른 제품과 중복 체크</span><span>오메가3+D 복합도 OK</span></div>
+    <div class="ev">📖 <b class="k">연구 근거</b> ① 19개 연구를 분석한 메타분석에서 알레르기 비염이 있는 아이들은 혈중 비타민D 농도가 더 낮은 경향을 보였어요(관련성 연구).<sup>[2]</sup><br>② 꽃가루 알레르기 비염 아이 38명(5~12세)에게 꽃가루 시즌 동안 비타민D 1,000IU를 더한 연구에서 증상·약물 사용 점수가 낮아졌어요(소규모 연구).<sup>[3]</sup></div>
+  </div></div>
+
+  <div class="card" style="--c:#4a7fd6"><div class="num">3</div><div>
+    <h3>아연<small>감기를 달고 사는 아이</small></h3>
+    <p class="t">아연은 <b>정상적인 면역 기능에 필요한 영양소</b>예요. 감기가 잦으면 코 점막이 쉴 틈이 없어 코 증상도 길어지기 쉬워요. 고기·해산물을 잘 안 먹는 편식 아이라면 더 챙겨 볼 만해요.</p>
+    <div class="pills"><span>나이별 권장량 안에서</span><span>종합비타민과 중복 체크</span><span>공복 메스꺼움이면 식후에</span></div>
+    <div class="ev">📖 <b class="k">연구 근거</b> 아연이 부족하면 면역세포 기능이 떨어진다는 것은 잘 알려져 있어요.<sup>[4]</sup> 다만 '많이 먹을수록 비염이 좋아진다'는 근거는 없어요. <b>부족하지 않게 채우는 것</b>이 목표이고, 나이별 상한섭취량이 있으니 정해진 양을 지켜 주세요.</div>
+  </div></div>
+
+  <div class="card" style="--c:#d6409f"><div class="num">4</div><div>
+    <h3>오메가3<small>아빠약사의 기본템</small></h3>
+    <p class="t">영상에서 "아무것도 안 먹이고 있다면 <b>기본은 오메가3부터</b>"라고 한 이유예요. 오메가3(EPA·DHA)는 몸의 염증 반응을 조절하는 물질의 재료가 돼요. 비염·아토피처럼 반복되는 고민이 있다면 DHA뿐 아니라 <b>EPA 함량</b>도 함께 보세요.</p>
+    <div class="pills"><span>EPA+DHA 함량</span><span>원료 출처·산패 관리</span><span>아이가 잘 먹는 제형</span></div>
+    <div class="ev">📖 <b class="k">연구 근거</b> ① 스웨덴 아이 3,285명을 12세까지 추적한 연구에서 돌 무렵 생선을 규칙적으로 먹은 아이들은 비염 위험이 낮았어요(관찰 연구).<sup>[5]</sup><br>② 성인 연구에서 적혈구막의 EPA 비율이 높은 사람일수록 알레르기 비염이 적었어요.<sup>[6]</sup></div>
+  </div></div>
+
+  <div class="card" style="--c:#f08c00"><div class="num">5</div><div>
+    <h3>커큐민<small>비염·아토피가 신경 쓰인다면</small></h3>
+    <p class="t">강황의 노란 성분 커큐민은 염증 반응과 관련해 연구가 활발한 성분이에요. 약점은 <b>그냥 먹으면 흡수가 잘 안 된다</b>는 것. 그래서 수용성·리포좀처럼 <b>흡수를 높인 원료</b>인지 꼭 확인하세요.</p>
+    <div class="pills"><span>흡수 높인 원료(수용성·리포좀)</span><span>커큐민 함량</span><span>섭취 가능 연령 확인</span></div>
+    <div class="ev">📖 <b class="k">연구 근거</b> 통년성 알레르기 비염 환자 241명이 2개월간 커큐민을 먹은 무작위 이중맹검 연구에서 재채기·콧물·코막힘이 줄고 코 기류 저항이 낮아졌어요.<sup>[7]</sup> 단, <b>성인 대상 연구</b>이고 아이 대상 연구는 아직 적어요.</div>
+  </div></div>
+
+  <div class="tip">
+    <div class="h">💡 같이 먹여도 될까요?</div>
+    오메가3·비타민D·아연·유산균·커큐민은 역할이 겹치지 않아 함께 챙겨도 괜찮아요. 다만 <b>한 번에 다 시작하기보다 하나씩</b>, 아이가 잘 먹는 제품부터 '간식처럼' 시작하세요. 아이는 하나라도 싫으면 다 안 먹거든요. 비타민D·아연은 여러 제품에 겹쳐 들어 있는 경우가 많으니 <b>하루 합계</b>를 꼭 확인하세요.
+  </div>
+
+  <div class="check">
+    <h2>✏️ 비염 아이 영양제 체크리스트</h2>
+    <div class="grid">
+      <div><i></i>코 세척·습도 같은 기본 관리를 하고 있나요?</div>
+      <div><i></i>오메가3의 EPA·DHA 함량을 확인했나요?</div>
+      <div><i></i>유산균 균주명이 표시돼 있나요?</div>
+      <div><i></i>커큐민은 흡수를 높인 원료인가요?</div>
+      <div><i></i>비타민D·아연이 여러 제품에 겹치지 않나요?</div>
+      <div><i></i>아이가 거부감 없이 먹는 맛·제형인가요?</div>
+    </div>
+  </div>
+
+  <div class="ref"><h4>참고문헌</h4>
+  <p>[1] Zajac AE, Adams AS, Turner JH. A systematic review and meta-analysis of probiotics for the treatment of allergic rhinitis. <i>Int Forum Allergy Rhinol.</i> 2015;5(6):524-532.<br>
+  [2] Kim YH, et al. Vitamin D levels in allergic rhinitis: a systematic review and meta-analysis. <i>Pediatr Allergy Immunol.</i> 2016;27(6):580-590.<br>
+  [3] Jerzyńska J, et al. Clinical and immunological effects of vitamin D supplementation during the pollen season in children with allergic rhinitis. <i>Arch Med Sci.</i> 2018;14(1):122-131.<br>
+  [4] Prasad AS. Zinc in human health: effect of zinc on immune cells. <i>Mol Med.</i> 2008;14(5-6):353-357.<br>
+  [5] Magnusson J, et al. Fish consumption in infancy and development of allergic disease up to age 12 y. <i>Am J Clin Nutr.</i> 2013;97(6):1324-1330.<br>
+  [6] Hoff S, et al. Allergic sensitisation and allergic rhinitis are associated with n-3 polyunsaturated fatty acids in the diet and in red blood cell membranes. <i>Eur J Clin Nutr.</i> 2005;59(9):1071-1080.<br>
+  [7] Wu S, Xiao D. Effect of curcumin on nasal symptoms and airflow in patients with perennial allergic rhinitis. <i>Ann Allergy Asthma Immunol.</i> 2016;117(6):697-702.</p></div>
+
+  <div class="foot">
+    <div class="d">본 자료는 일반적인 영양 정보이며 의학적 진단·치료를 대신하지 않습니다. 건강기능식품은 질병의 예방 및 치료를 위한 의약품이 아닙니다.<br>코막힘으로 잠을 못 자거나, 누런 콧물·열이 이어지거나, 증상이 오래가면 진료를 받아 주세요. 아이 나이에 맞는 양과 복용 중인 약은 약사와 상담해 주세요.</div>
+    <div class="s"><b>의학박사·약학박사 아빠약사</b><span>비염 아이 영양 가이드</span></div>
+  </div>
+</div>
+</body></html>
